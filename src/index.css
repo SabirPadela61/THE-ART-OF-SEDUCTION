@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-gold: var(--gold);
+  --color-dark: var(--dark);
+  --color-crimson: var(--crimson);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-sidebar: var(--sidebar);
+  --color-txt-90: var(--text-90);
+  --color-txt-80: var(--text-80);
+  --color-txt-70: var(--text-70);
+  --color-txt-60: var(--text-60);
+  --color-txt-50: var(--text-50);
+  --color-txt-40: var(--text-40);
+  --color-txt-30: var(--text-30);
+  --color-txt-20: var(--text-20);
+  --color-txt-10: var(--text-10);
+}
+
+:root {
+  --gold: #D4AF37;
+  --dark: #0A0A0A;
+  --crimson: #8B0000;
+  --card: rgba(255, 255, 255, 0.05);
+  --border: rgba(255, 255, 255, 0.1);
+  --sidebar: #050505;
+  --text-90: rgba(255, 255, 255, 0.9);
+  --text-80: rgba(255, 255, 255, 0.8);
+  --text-70: rgba(255, 255, 255, 0.7);
+  --text-60: rgba(255, 255, 255, 0.6);
+  --text-50: rgba(255, 255, 255, 0.5);
+  --text-40: rgba(255, 255, 255, 0.4);
+  --text-30: rgba(255, 255, 255, 0.3);
+  --text-20: rgba(255, 255, 255, 0.2);
+  --text-10: rgba(255, 255, 255, 0.1);
+}
+
+.theme-royal {
+  --gold: #F3E5AB;
+  --dark: #2C1E0F;
+  --crimson: #D4AF37;
+  --card: rgba(243, 229, 171, 0.05);
+  --border: rgba(243, 229, 171, 0.1);
+  --sidebar: #1A120B;
+  --text-90: rgba(255, 255, 255, 0.9);
+  --text-80: rgba(255, 255, 255, 0.8);
+  --text-70: rgba(255, 255, 255, 0.7);
+  --text-60: rgba(255, 255, 255, 0.6);
+  --text-50: rgba(255, 255, 255, 0.5);
+  --text-40: rgba(255, 255, 255, 0.4);
+  --text-30: rgba(255, 255, 255, 0.3);
+  --text-20: rgba(255, 255, 255, 0.2);
+  --text-10: rgba(255, 255, 255, 0.1);
+}
+
+.theme-crimson {
+  --gold: #FFD700;
+  --dark: #1A0000;
+  --crimson: #DC143C;
+  --card: rgba(220, 20, 60, 0.05);
+  --border: rgba(220, 20, 60, 0.1);
+  --sidebar: #0F0000;
+  --text-90: rgba(255, 255, 255, 0.9);
+  --text-80: rgba(255, 255, 255, 0.8);
+  --text-70: rgba(255, 255, 255, 0.7);
+  --text-60: rgba(255, 255, 255, 0.6);
+  --text-50: rgba(255, 255, 255, 0.5);
+  --text-40: rgba(255, 255, 255, 0.4);
+  --text-30: rgba(255, 255, 255, 0.3);
+  --text-20: rgba(255, 255, 255, 0.2);
+  --text-10: rgba(255, 255, 255, 0.1);
+}
+
+.theme-light {
+  --gold: #8B4513;
+  --dark: #FDF5E6;
+  --crimson: #8B0000;
+  --card: rgba(139, 69, 19, 0.05);
+  --border: rgba(139, 69, 19, 0.1);
+  --sidebar: #F5E6D3;
+  --text-90: rgba(10, 10, 10, 0.9);
+  --text-80: rgba(10, 10, 10, 0.8);
+  --text-70: rgba(10, 10, 10, 0.7);
+  --text-60: rgba(10, 10, 10, 0.6);
+  --text-50: rgba(10, 10, 10, 0.5);
+  --text-40: rgba(10, 10, 10, 0.4);
+  --text-30: rgba(10, 10, 10, 0.3);
+  --text-20: rgba(10, 10, 10, 0.2);
+  --text-10: rgba(10, 10, 10, 0.1);
+}
+
+.theme-emerald {
+  --gold: #C0C0C0;
+  --dark: #013220;
+  --crimson: #50C878;
+  --card: rgba(80, 200, 120, 0.05);
+  --border: rgba(80, 200, 120, 0.1);
+  --sidebar: #012618;
+  --text-90: rgba(255, 255, 255, 0.9);
+  --text-80: rgba(255, 255, 255, 0.8);
+  --text-70: rgba(255, 255, 255, 0.7);
+  --text-60: rgba(255, 255, 255, 0.6);
+  --text-50: rgba(255, 255, 255, 0.5);
+  --text-40: rgba(255, 255, 255, 0.4);
+  --text-30: rgba(255, 255, 255, 0.3);
+  --text-20: rgba(255, 255, 255, 0.2);
+  --text-10: rgba(255, 255, 255, 0.1);
+}
+
+.theme-ocean {
+  --gold: #00CED1;
+  --dark: #001F3F;
+  --crimson: #0074D9;
+  --card: rgba(0, 206, 209, 0.05);
+  --border: rgba(0, 206, 209, 0.1);
+  --sidebar: #00152B;
+  --text-90: rgba(255, 255, 255, 0.9);
+  --text-80: rgba(255, 255, 255, 0.8);
+  --text-70: rgba(255, 255, 255, 0.7);
+  --text-60: rgba(255, 255, 255, 0.6);
+  --text-50: rgba(255, 255, 255, 0.5);
+  --text-40: rgba(255, 255, 255, 0.4);
+  --text-30: rgba(255, 255, 255, 0.3);
+  --text-20: rgba(255, 255, 255, 0.2);
+  --text-10: rgba(255, 255, 255, 0.1);
+}
+
+.theme-sepia {
+  --gold: #5E4B3C;
+  --dark: #D2B48C;
+  --crimson: #8B4513;
+  --card: rgba(94, 75, 60, 0.05);
+  --border: rgba(94, 75, 60, 0.1);
+  --sidebar: #C19A6B;
+  --text-90: rgba(44, 30, 15, 0.9);
+  --text-80: rgba(44, 30, 15, 0.8);
+  --text-70: rgba(44, 30, 15, 0.7);
+  --text-60: rgba(44, 30, 15, 0.6);
+  --text-50: rgba(44, 30, 15, 0.5);
+  --text-40: rgba(44, 30, 15, 0.4);
+  --text-30: rgba(44, 30, 15, 0.3);
+  --text-20: rgba(44, 30, 15, 0.2);
+  --text-10: rgba(44, 30, 15, 0.1);
+}
+
+.theme-cyber {
+  --gold: #00FFFF;
+  --dark: #050505;
+  --crimson: #FF00FF;
+  --card: rgba(0, 255, 255, 0.05);
+  --border: rgba(0, 255, 255, 0.1);
+  --sidebar: #000000;
+  --text-90: rgba(255, 255, 255, 0.9);
+  --text-80: rgba(255, 255, 255, 0.8);
+  --text-70: rgba(255, 255, 255, 0.7);
+  --text-60: rgba(255, 255, 255, 0.6);
+  --text-50: rgba(255, 255, 255, 0.5);
+  --text-40: rgba(255, 255, 255, 0.4);
+  --text-30: rgba(255, 255, 255, 0.3);
+  --text-20: rgba(255, 255, 255, 0.2);
+  --text-10: rgba(255, 255, 255, 0.1);
+}
+
+.theme-purple {
+  --gold: #E0B0FF;
+  --dark: #1A0B2E;
+  --crimson: #9370DB;
+  --card: rgba(224, 176, 255, 0.05);
+  --border: rgba(224, 176, 255, 0.1);
+  --sidebar: #0F061A;
+  --text-90: rgba(255, 255, 255, 0.9);
+  --text-80: rgba(255, 255, 255, 0.8);
+  --text-70: rgba(255, 255, 255, 0.7);
+  --text-60: rgba(255, 255, 255, 0.6);
+  --text-50: rgba(255, 255, 255, 0.5);
+  --text-40: rgba(255, 255, 255, 0.4);
+  --text-30: rgba(255, 255, 255, 0.3);
+  --text-20: rgba(255, 255, 255, 0.2);
+  --text-10: rgba(255, 255, 255, 0.1);
+}
+
+.theme-forest {
+  --gold: #FFB7C5;
+  --dark: #0B1A0F;
+  --crimson: #2E8B57;
+  --card: rgba(255, 183, 197, 0.05);
+  --border: rgba(255, 183, 197, 0.1);
+  --sidebar: #060F09;
+  --text-90: rgba(255, 255, 255, 0.9);
+  --text-80: rgba(255, 255, 255, 0.8);
+  --text-70: rgba(255, 255, 255, 0.7);
+  --text-60: rgba(255, 255, 255, 0.6);
+  --text-50: rgba(255, 255, 255, 0.5);
+  --text-40: rgba(255, 255, 255, 0.4);
+  --text-30: rgba(255, 255, 255, 0.3);
+  --text-20: rgba(255, 255, 255, 0.2);
+  --text-10: rgba(255, 255, 255, 0.1);
+}
+
+@layer base {
+  body {
+    @apply bg-dark text-[var(--text-90)] font-sans antialiased transition-colors duration-500;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.2);
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.4);
+}
